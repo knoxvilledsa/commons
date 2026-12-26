@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Knoxville Area DSA//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-22-general-meeting@knoxvilledsa.org
+DTSTAMP:20261226T140422Z
+DTSTART:20270222T230000Z
+DTEND:20270223T003000Z
+SUMMARY:General Meeting
+DESCRIPTION:The whole chapter meets to make decisions together. Open to eve
+ ryone\, members and newcomers alike. Come early\, say hello\, and see what
+  the chapter is working on.\n\nOnline via Zoom\, plus an in-person spot an
+ nounced with the agenda.\n\nhttps://knoxvilledsa.solidarity.tech/general-m
+ eeting
+URL:https://knoxvilledsa.solidarity.tech/general-meeting
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Knoxville Area DSA//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-10-planning-meeting@knoxvilledsa.org
+DTSTAMP:20261226T140422Z
+DTSTART:20270110T230000Z
+DTEND:20270111T000000Z
+SUMMARY:Planning Meeting
+DESCRIPTION:Members meet to help shape the agenda for the upcoming General 
+ Meeting. New members are welcome to sit in\, but the General Meeting and t
+ he monthly workshop are better first stops. Can’t make it? Email your ag
+ enda item to secretary@knoxvilledsa.org in advance.\n\nOnline only\, joine
+ d by RSVP.\n\nhttps://knoxvilledsa.solidarity.tech/planning-meeting
+URL:https://knoxvilledsa.solidarity.tech/planning-meeting
+END:VEVENT
+END:VCALENDAR

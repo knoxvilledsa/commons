@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Knoxville Area DSA//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-02-08-monthly-workshop@knoxvilledsa.org
+DTSTAMP:20261226T140422Z
+DTSTART:20270208T230000Z
+DTEND:20270209T010000Z
+SUMMARY:Monthly Workshop
+DESCRIPTION:The chapter’s working groups and committees meet here to work
+  on their projects side by side. If you don’t have a group yet\, this is
+  the place to find one.\n\nIn person. RSVP to get the location and a remin
+ der.\n\nhttps://knoxvilledsa.solidarity.tech/workshop
+URL:https://knoxvilledsa.solidarity.tech/workshop
+END:VEVENT
+END:VCALENDAR

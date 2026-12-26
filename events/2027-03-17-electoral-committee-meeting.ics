@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Knoxville Area DSA//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-03-17-electoral-committee-meeting@knoxvilledsa.org
+DTSTAMP:20261226T140422Z
+DTSTART:20270317T220000Z
+DTEND:20270317T230000Z
+SUMMARY:Electoral Committee meeting
+DESCRIPTION:The Electoral Committee meets online to plan the chapter’s el
+ ectoral work. New members are welcome. RSVP to get the Zoom link.\n\nOnlin
+ e on Zoom. RSVP to get the link.\n\nhttps://knoxvilledsa.solidarity.tech/e
+ lectoral-committee-meeting
+URL:https://knoxvilledsa.solidarity.tech/electoral-committee-meeting
+END:VEVENT
+END:VCALENDAR
