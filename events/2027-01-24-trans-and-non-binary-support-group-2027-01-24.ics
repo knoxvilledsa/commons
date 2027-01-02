@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Knoxville Area DSA//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-24-trans-and-non-binary-support-group-2027-01-24@knoxvilledsa.o
+ rg
+DTSTAMP:20270102T192042Z
+DTSTART:20270124T170000Z
+DTEND:20270124T190000Z
+SUMMARY:Trans and Non-Binary Support Group
+DESCRIPTION:A support group for trans and non-binary people\, at Stone’s 
+ Throw Coffee. No RSVP needed\, just show up.\n\nhttps://knoxvilledsa.org/e
+ vents
+URL:https://knoxvilledsa.org/events
+END:VEVENT
+END:VCALENDAR

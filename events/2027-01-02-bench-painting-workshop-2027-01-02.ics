@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Knoxville Area DSA//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-02-bench-painting-workshop-2027-01-02@knoxvilledsa.org
+DTSTAMP:20270102T192042Z
+DTSTART:20270102T160000Z
+DTEND:20270102T190000Z
+SUMMARY:Bench Painting Workshop
+DESCRIPTION:Come paint with the Public Transit Working Group. We’re getti
+ ng wooden benches ready to go in at Knoxville bus stops\, from 11:00 AM to
+  2:00 PM.\n\nIn person. RSVP to get the location.\n\nhttps://knoxvilledsa.
+ solidarity.tech/bench-painting-workshop
+URL:https://knoxvilledsa.solidarity.tech/bench-painting-workshop
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Knoxville Area DSA//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2027-01-23-monthly-social-rickys-bar-2027-01-23@knoxvilledsa.org
+DTSTAMP:20270102T192042Z
+DTSTART:20270123T230000Z
+DTEND:20270124T020000Z
+SUMMARY:Monthly social at Ricky’s Bar
+DESCRIPTION:Come hang out with Knoxville DSA at our monthly social at Ricky
+ ’s Bar. Meet folks from the chapter\, bring a friend\, and say hi. Every
+ one is welcome\, just show up.\n\nhttps://knoxvilledsa.org/events
+URL:https://knoxvilledsa.org/events
+END:VEVENT
+END:VCALENDAR
